@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Syed Mohammad Raza Hamdani, AI operations and AI builder</title>
-<meta name="claude:search" content="Personal portfolio of an AI operations lead and builder. Opens with who he is, key figures and buttons to live demos and email, then two unofficial carrier help desk demos, current builds, case studies from running support AI at a US carrier, and contact details. Calm green and off-white design with a serif headline.">
+<meta name="claude:search" content="Personal portfolio of an AI operations lead and builder. Opens with who he is, key figures and buttons to live demos and email, then three unofficial help desk demos, current builds, case studies from running support AI at a US carrier, and contact details. Calm green and off-white design with a serif headline.">
 <meta name="description" content="AI operations lead and builder. Live help desk demos, current builds, and case studies from running the AI side of support at a US carrier.">
 <style>
   :root {
@@ -68,7 +68,8 @@
   .cap { color: var(--muted); max-width: 44rem; }
 
   /* Demos */
-  .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  @media (max-width: 56rem) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 40rem) { .cards { grid-template-columns: 1fr; } }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: 0.5rem; padding: 1.25rem; display: flex; flex-direction: column; }
   .card .where { font-size: 0.9rem; color: var(--muted); margin-bottom: 0.75rem; }
@@ -141,8 +142,14 @@
 <section id="demos" aria-labelledby="demos-h">
   <div class="wrap">
     <h2 id="demos-h">Live demos: an AI help desk I built</h2>
-    <p class="cap">One engine, many companies. Each demo answers only from one carrier's public help centre, shows its sources, and hands off to a person when it isn't sure or when the question needs one.</p>
+    <p class="cap">One engine, many companies. Each demo answers only from one company's public pages, shows its sources, and hands off to a person when it isn't sure or when the question needs one.</p>
     <div class="cards">
+      <div class="card">
+        <h3>Cervana AI</h3>
+        <p class="where">AI voice agents, EU · 30 help articles · voice</p>
+        <p class="try">Type or just talk, in any language. Try asking whether it speaks Urdu and Turkish, what happens when you run out of minutes, or for a refund to see the hand-off.</p>
+        <a class="btn" href="https://support-demo-cervana.mohammadhamdani2025.workers.dev" rel="noopener">Open the demo</a>
+      </div>
       <div class="card">
         <h3>Red Pocket Mobile</h3>
         <p class="where">United States · 154 help articles</p>
@@ -161,9 +168,9 @@
       <li><strong>Check</strong>If the match is weak, it says so and hands off instead of guessing.</li>
       <li><strong>Answer</strong>A reply drawn only from the help centre, with its sources shown.</li>
       <li><strong>Hand off</strong>Refunds, disputes, complaints and attempts to trick it go to a person, with a note for the agent.</li>
-      <li><strong>Test</strong>Every build re-runs the test set: the right article in the top three for 57 of 59 questions.</li>
+      <li><strong>Test</strong>Every build re-runs the test set: the right article in the top three for 81 of 83 questions.</li>
     </ol>
-    <p class="fine">Unofficial demos built only from each carrier's public help centre. Not affiliated with or endorsed by either company. Please don't enter account details; questions are logged to find gaps in the help centre.</p>
+    <p class="fine">Unofficial demos built only from each company's public website and help pages. Not affiliated with or endorsed by any company shown. Please don't enter account details; questions are logged to find gaps in the help centre.</p>
   </div>
 </section>
 
@@ -244,7 +251,7 @@
   <div class="wrap">
     <p>Istanbul, Türkiye · MBA candidate, Bahçeşehir University, expected January 2028.</p>
     <p><a href="system.html">How the US Mobile system worked</a> · <a href="https://www.linkedin.com/in/syed-mohammad-hamdani-295851213" rel="noopener">LinkedIn</a></p>
-    <p>This page is independent of US Mobile, Red Pocket Mobile and Moose Mobile.</p>
+    <p>This page is independent of US Mobile, Cervana AI, Red Pocket Mobile and Moose Mobile.</p>
   </div>
 </footer>
 
