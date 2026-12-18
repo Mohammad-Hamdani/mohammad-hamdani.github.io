@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Syed Mohammad Raza Hamdani, AI operations and AI builder</title>
-<meta name="claude:search" content="Personal portfolio of an AI operations lead and builder. Opens with who he is, key figures and buttons to case studies, live demos and email, then three unofficial help desk demos, three product case studies with drawn illustrations (a university international office assistant, a private equity deal-sourcing engine, and his study start-up), case studies from running support AI at a US carrier, and contact details. Calm green and off-white design with a serif headline.">
+<meta name="claude:search" content="Personal portfolio of an AI operations lead and builder. Opens with who he is, key figures and buttons to case studies, an interactive walkthrough, live demos and email, a prominent walkthrough banner, then three unofficial help desk demos, three product case studies with drawn illustrations (a university international office assistant, a private equity deal-sourcing engine, and his study start-up), case studies from running support AI at a US carrier, and contact details. Calm green and off-white design with a serif headline.">
 <meta name="description" content="AI operations lead and builder. Live help desk demos, product case studies, and case studies from running the AI side of support at a US carrier.">
 <style>
   :root {
@@ -153,6 +153,15 @@
   .v-t-warn { fill: #b8741a; font-weight: 600; font-size: 11px; }
   .v-t-sm { fill: var(--text); font-size: 11.5px; }
   .v-t-chip { fill: var(--accent); font-weight: 600; font-size: 11px; }
+
+  /* Walkthrough callout */
+  .walk { display: grid; gap: 0.3rem; margin: 1.5rem 0 0; padding: 1.25rem 1.4rem; border-radius: 0.75rem; background: var(--band); color: var(--band-ink); text-decoration: none; border: 1px solid var(--band); }
+  .walk:hover strong, .walk:focus-visible strong { text-decoration: underline; text-underline-offset: 0.18em; }
+  .walk:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .walk-k { font-size: 0.88rem; opacity: 0.85; }
+  .walk strong { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 500; font-size: clamp(1.15rem, 3vw, 1.45rem); line-height: 1.25; }
+  .walk-go { font-weight: 600; margin-top: 0.3rem; }
+  .walk-top { margin-top: 2rem; }
 </style>
 </head>
 <body>
@@ -166,11 +175,12 @@
     <p class="sub">At US Mobile, a US carrier with about a million customers, I owned what its AI told 300+ support agents to say, across about 178,000 chats a month, and was promoted to Lead. Now I build AI products end to end.</p>
     <div class="ctas">
       <a class="btn primary" href="#work">See the case studies</a>
+      <a class="btn" href="system.html">Interactive walkthrough</a>
       <a class="btn" href="#demos">Try the live demos</a>
       <a class="btn" href="mailto:mohammadhamdani2025@gmail.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/syed-mohammad-hamdani-295851213" rel="noopener">LinkedIn</a>
     </div>
-    <p class="meta">Istanbul, Türkiye · Available now, remote worldwide · mohammadhamdani2025@gmail.com</p>
+    <p class="meta">Istanbul, Turkey · Available now, remote worldwide · mohammadhamdani2025@gmail.com</p>
   </div>
 </header>
 
@@ -181,6 +191,10 @@
   <div><b>300+</b><span>support agents working from it, around the clock</span></div>
   <div><b>6,000+</b><span>emails a month drafted by AI within two weeks of my launch</span></div>
   <div><b>14 months</b><span>from analyst to Lead</span></div>
+</div>
+
+<div class="wrap">
+  <a class="walk walk-top" href="system.html"><span class="walk-k">Interactive walkthrough</span><strong>How I ran the AI side of support for a US carrier with about a million customers</strong><span class="walk-go">Open the walkthrough →</span></a>
 </div>
 
 <section id="demos" aria-labelledby="demos-h">
@@ -240,16 +254,16 @@
             <li>Seven office automations in three phases, from offer letter to settled in, including an arrival planner that reminds students 30, 14 and 7 days before each deadline.</li>
           </ul>
         </div>
-        <figure class="viz" aria-label="Illustration of a student asking in Turkish and the assistant answering with sources, above a timeline from offer to settled in">
+        <figure class="viz" aria-label="Illustration of a student asking about a residence permit and the assistant answering with sources, above a timeline from offer to settled in">
           <svg viewBox="0 0 360 300" role="img" aria-hidden="true">
             <rect class="v-panel" x="8" y="8" width="344" height="176" rx="14"/>
             <rect class="v-bubble-me" x="132" y="24" width="204" height="40" rx="12"/>
-            <text class="v-t-inv" x="146" y="42">İkamet izni için hangi</text>
-            <text class="v-t-inv" x="146" y="56">belgeler gerekiyor?</text>
+            <text class="v-t-inv" x="146" y="42">What documents do I need</text>
+            <text class="v-t-inv" x="146" y="56">for my residence permit?</text>
             <rect class="v-bubble" x="24" y="76" width="236" height="62" rx="12"/>
             <text class="v-t" x="38" y="96">You'll need your passport, four</text>
             <text class="v-t" x="38" y="110">photos and health insurance…</text>
-            <text class="v-t-mute" x="38" y="127">Yanıt Türkçe · 2 sources</text>
+            <text class="v-t-mute" x="38" y="127">Answered from 2 official pages</text>
             <rect class="v-src" x="24" y="148" width="112" height="22" rx="11"/>
             <text class="v-t-chip" x="34" y="163">Residence permit</text>
             <rect class="v-src" x="142" y="148" width="72" height="22" rx="11"/>
@@ -326,11 +340,11 @@
       <div class="study-head">
         <p class="kicker">My own start-up · founder and builder</p>
         <h3 id="t-h">The Thinking Method™: AI that makes students think instead of writing for them</h3>
-        <p class="chip">Live pilot with students since December 2026 · English and Türkçe</p>
+        <p class="chip">Live pilot with students since December 2026</p>
       </div>
       <div class="study-body">
         <div class="study-text">
-          <p><strong>Why it matters.</strong> 94% of UK undergraduates say they use generative AI for assessed work (<a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/" rel="noopener">HEPI, 2026</a>). In a study of nearly 1,000 high school students in Türkiye, those given an open chatbot scored 17% worse on the exam once it was taken away, while a version built to guide them showed no drop (<a href="https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education" rel="noopener">Bastani et al., PNAS, 2025</a>). The tool decides whether students learn.</p>
+          <p><strong>Why it matters.</strong> 94% of UK undergraduates say they use generative AI for assessed work (<a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/" rel="noopener">HEPI, 2026</a>). In a study of nearly 1,000 high school students in Turkey, those given an open chatbot scored 17% worse on the exam once it was taken away, while a version built to guide them showed no drop (<a href="https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education" rel="noopener">Bastani et al., PNAS, 2025</a>). The tool decides whether students learn.</p>
           <p><strong>What it does.</strong></p>
           <ul class="did">
             <li>The student does the thinking. The Thinking Method guides them all the way to finished, original work in their own words.</li>
@@ -372,7 +386,8 @@
 <section aria-labelledby="usm-h">
   <div class="wrap">
     <h2 id="usm-h">At US Mobile: running the AI side of support</h2>
-    <p class="cap">Seventeen months, from the support floor to Lead. The AI drafted replies for agents in chat and email; I authored and owned the playbooks it followed, the style guide that set how it talked, and the testing and release process for every change. <a href="system.html">See the interactive walk-through of how the system worked.</a></p>
+    <p class="cap">Seventeen months, from the support floor to Lead. The AI drafted replies for agents in chat and email; I authored and owned the playbooks it followed, the style guide that set how it talked, and the testing and release process for every change.</p>
+    <a class="walk" href="system.html"><span class="walk-k">Interactive walkthrough</span><strong>See how the US carrier support AI worked, step by step</strong><span class="walk-go">Open the walkthrough →</span></a>
     <div class="cases">
       <div class="case">
         <h3>Checked every change before customers saw it</h3>
@@ -421,7 +436,7 @@
 
 <footer>
   <div class="wrap">
-    <p>Istanbul, Türkiye · MBA candidate, Bahçeşehir University, expected January 2028.</p>
+    <p>Istanbul, Turkey · MBA candidate, Bahçeşehir University, expected January 2028.</p>
     <p><a href="system.html">How the US Mobile system worked</a> · <a href="https://www.linkedin.com/in/syed-mohammad-hamdani-295851213" rel="noopener">LinkedIn</a></p>
     <p>This page is independent of US Mobile, Cervana AI, Red Pocket Mobile and Moose Mobile.</p>
     <p>© 2026 Syed Mohammad Raza Hamdani. The Thinking Method™ is his own start-up; its method, code and design are not public.</p>
