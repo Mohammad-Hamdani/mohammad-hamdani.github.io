@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Syed Mohammad Raza Hamdani, AI operations and AI builder</title>
-<meta name="claude:search" content="Personal portfolio of an AI operations lead and builder. Opens with who he is, key figures and buttons to live demos and email, then three unofficial help desk demos, current builds, case studies from running support AI at a US carrier, and contact details. Calm green and off-white design with a serif headline.">
-<meta name="description" content="AI operations lead and builder. Live help desk demos, current builds, and case studies from running the AI side of support at a US carrier.">
+<meta name="claude:search" content="Personal portfolio of an AI operations lead and builder. Opens with who he is, key figures and buttons to case studies, live demos and email, then three unofficial help desk demos, three product case studies with drawn illustrations (a university international office assistant, a private equity deal-sourcing engine, and his study start-up), case studies from running support AI at a US carrier, and contact details. Calm green and off-white design with a serif headline.">
+<meta name="description" content="AI operations lead and builder. Live help desk demos, product case studies, and case studies from running the AI side of support at a US carrier.">
 <style>
   :root {
     --bg: #fbfaf6;
@@ -110,6 +110,49 @@
   .close .btn.primary { color: var(--band); }
   footer { padding: 2rem 0 3rem; color: var(--muted); font-size: 0.95rem; }
   footer p { margin-bottom: 0.4rem; }
+
+  /* Case studies */
+  .study { margin-top: 2.25rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+  .study:first-of-type { border-top: 0; padding-top: 0.5rem; }
+  .kicker { font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.4rem; }
+  .study h3 { font-size: clamp(1.35rem, 3.4vw, 1.75rem); max-width: 42rem; margin-bottom: 0.6rem; }
+  .chip { display: inline-block; font-size: 0.88rem; font-weight: 600; color: var(--accent); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.75rem; margin: 0 0 1.25rem; }
+  .study-body { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.75rem; align-items: start; }
+  @media (max-width: 50rem) { .study-body { grid-template-columns: 1fr; } }
+  .study-text p, .did { font-size: 0.98rem; }
+  .did { margin: 0 0 1rem; padding-left: 1.1rem; }
+  .did li { margin-bottom: 0.45rem; }
+  .viz { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 0.75rem; padding: 1rem; }
+  .viz svg { display: block; width: 100%; height: auto; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .nums { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0 0; }
+  @media (max-width: 46rem) { .nums { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .nums div { border-top: 3px solid var(--accent); padding-top: 0.5rem; }
+  .nums dt { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: clamp(1.4rem, 3.4vw, 1.9rem); color: var(--accent); line-height: 1.1; }
+  .nums dd { margin: 0.2rem 0 0; font-size: 0.92rem; color: var(--muted); line-height: 1.4; }
+  .btn.small { min-height: 40px; padding: 0.4rem 1rem; color: var(--accent); }
+  .cta-line { margin-top: 0.5rem; }
+  .v-panel { fill: var(--bg); stroke: var(--line); }
+  .v-bubble { fill: var(--bg); stroke: var(--line); }
+  .v-bubble-me, .v-bar, .v-lock { fill: var(--accent); }
+  .v-bar2 { fill: var(--accent); opacity: 0.55; }
+  .v-out, .v-tag, .v-paper { fill: var(--bg); stroke: var(--line); }
+  .v-src { fill: none; stroke: var(--accent); }
+  .v-hand { fill: none; stroke: #b8741a; stroke-dasharray: 3 3; }
+  .v-line { stroke: var(--accent); stroke-width: 2; }
+  .v-steps circle { fill: var(--bg); stroke: var(--accent); stroke-width: 2.5; }
+  .v-scrib, .v-pl { fill: none; stroke: var(--muted); stroke-width: 2; stroke-linecap: round; }
+  .v-arrow { stroke: var(--accent); stroke-width: 2.5; }
+  .v-head { fill: var(--accent); }
+  .v-lock-b { fill: var(--bg); }
+  .v-lock-s { fill: none; stroke: var(--bg); stroke-width: 3.5; }
+  .v-t, .v-t-inv, .v-t-mute, .v-t-acc, .v-t-warn, .v-t-sm { font-size: 12.5px; }
+  .v-t { fill: var(--text); }
+  .v-t-inv { fill: var(--bg); font-weight: 600; }
+  .v-t-mute { fill: var(--muted); font-size: 11.5px; }
+  .v-t-acc { fill: var(--accent); font-weight: 600; }
+  .v-t-warn { fill: #b8741a; font-weight: 600; font-size: 11px; }
+  .v-t-sm { fill: var(--text); font-size: 11.5px; }
+  .v-t-chip { fill: var(--accent); font-weight: 600; font-size: 11px; }
 </style>
 </head>
 <body>
@@ -122,7 +165,8 @@
     <p class="lede">I make customer support AI give the right answer, and I build the software that does it.</p>
     <p class="sub">At US Mobile, a US carrier with about a million customers, I owned what its AI told 300+ support agents to say, across about 178,000 chats a month, and was promoted to Lead. Now I build AI products end to end.</p>
     <div class="ctas">
-      <a class="btn primary" href="#demos">Try the live demos</a>
+      <a class="btn primary" href="#work">See the case studies</a>
+      <a class="btn" href="#demos">Try the live demos</a>
       <a class="btn" href="mailto:mohammadhamdani2025@gmail.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/syed-mohammad-hamdani-295851213" rel="noopener">LinkedIn</a>
     </div>
@@ -174,28 +218,156 @@
   </div>
 </section>
 
-<section aria-labelledby="builds-h">
+<section id="work" aria-labelledby="work-h">
   <div class="wrap">
-    <h2 id="builds-h">What I'm building now</h2>
-    <div class="builds">
-      <article>
-        <h3>Showdown</h3>
-        <p class="tag">Deal sourcing for a private-markets firm · sole developer</p>
-        <p>Reads industry conference agendas, speakers and sponsors and turns them into a ranked list of companies that fit the firm's investment criteria, with the evidence behind each score. A three-conference trial captured 800+ companies. Python, Postgres, FastAPI, 100+ automated tests.</p>
-      </article>
-      <article>
-        <h3>The Thinking Method</h3>
-        <p class="tag">AI study tool · founder</p>
-        <p>Helps university students do their own thinking and produce original work. In live pilot with early users since December 2026, and invited to pitch an institutional pilot to Bahçeşehir University's innovation hub.</p>
-      </article>
-      <article>
-        <h3>AI help desk engine</h3>
-        <p class="tag">Support AI · independent project</p>
-        <p>The engine behind the demos above, on Cloudflare Workers. A new company is a folder of its help centre, not a new codebase. It also drafts email replies and keeps a report of the questions the help centre can't answer.</p>
-      </article>
-    </div>
+    <h2 id="work-h">Case studies: three products I designed and built</h2>
+    <p class="cap">Each started from a real problem and became working software. Here is what each one does and what it achieved. Code, prompts and client details stay private, and I'm glad to walk you through any of them live.</p>
+
+    <article class="study" id="university" aria-labelledby="u-h">
+      <div class="study-head">
+        <p class="kicker">Private international university, Istanbul · International Office</p>
+        <h3 id="u-h">An AI front desk for international students, in their own language</h3>
+        <p class="chip">Prototype built on spec · live demo on request</p>
+      </div>
+      <div class="study-body">
+        <div class="study-text">
+          <p><strong>The problem.</strong> An international office answers the same questions all year: visas, residence permits, fees, deadlines. Students write in many languages, and the answers sit across dozens of pages that don't always agree.</p>
+          <p><strong>What I built.</strong></p>
+          <ul class="did">
+            <li>A chat and voice assistant that answers only from the university's public pages, shows its sources and replies in the student's language.</li>
+            <li>An office inbox that drafts email replies for staff, with notes on what to check before sending.</li>
+            <li>Hand-off to a person for anything sensitive, like a visa refusal or a refund.</li>
+            <li>Seven office automations in three phases, from offer letter to settled in, including an arrival planner that reminds students 30, 14 and 7 days before each deadline.</li>
+          </ul>
+        </div>
+        <figure class="viz" aria-label="Illustration of a student asking in Turkish and the assistant answering with sources, above a timeline from offer to settled in">
+          <svg viewBox="0 0 360 300" role="img" aria-hidden="true">
+            <rect class="v-panel" x="8" y="8" width="344" height="176" rx="14"/>
+            <rect class="v-bubble-me" x="132" y="24" width="204" height="40" rx="12"/>
+            <text class="v-t-inv" x="146" y="42">İkamet izni için hangi</text>
+            <text class="v-t-inv" x="146" y="56">belgeler gerekiyor?</text>
+            <rect class="v-bubble" x="24" y="76" width="236" height="62" rx="12"/>
+            <text class="v-t" x="38" y="96">You'll need your passport, four</text>
+            <text class="v-t" x="38" y="110">photos and health insurance…</text>
+            <text class="v-t-mute" x="38" y="127">Yanıt Türkçe · 2 sources</text>
+            <rect class="v-src" x="24" y="148" width="112" height="22" rx="11"/>
+            <text class="v-t-chip" x="34" y="163">Residence permit</text>
+            <rect class="v-src" x="142" y="148" width="72" height="22" rx="11"/>
+            <text class="v-t-chip" x="152" y="163">Insurance</text>
+            <rect class="v-hand" x="220" y="148" width="126" height="22" rx="11"/>
+            <text class="v-t-warn" x="229" y="163">Visa refused → staff</text>
+            <line class="v-line" x1="30" y1="240" x2="330" y2="240"/>
+            <g class="v-steps">
+              <circle cx="30" cy="240" r="7"/><circle cx="105" cy="240" r="7"/><circle cx="180" cy="240" r="7"/><circle cx="255" cy="240" r="7"/><circle cx="330" cy="240" r="7"/>
+            </g>
+            <text class="v-t-sm" x="30" y="222" text-anchor="middle">Offer</text>
+            <text class="v-t-sm" x="105" y="222" text-anchor="middle">Visa</text>
+            <text class="v-t-sm" x="180" y="222" text-anchor="middle">Arrival</text>
+            <text class="v-t-sm" x="255" y="222" text-anchor="middle">Permit</text>
+            <text class="v-t-sm" x="330" y="222" text-anchor="middle">Settled</text>
+            <text class="v-t-mute" x="180" y="272" text-anchor="middle">Reminders 30, 14 and 7 days before each deadline</text>
+          </svg>
+        </figure>
+      </div>
+      <dl class="nums">
+        <div><dt>57</dt><dd>help articles built from the university's public pages</dd></div>
+        <div><dt>46</dt><dd>conflicts and gaps found across those pages</dd></div>
+        <div><dt>30 of 31</dt><dd>test questions with the right article in the top three</dd></div>
+        <div><dt>16 of 16</dt><dd>hand-off and special-case tests passed</dd></div>
+      </dl>
+      <p class="fine">Built from public information only. Not affiliated with or endorsed by the university, which is why it isn't named here.</p>
+    </article>
+
+    <article class="study" id="showdown" aria-labelledby="s-h">
+      <div class="study-head">
+        <p class="kicker">Private equity firm · deal sourcing · sole developer</p>
+        <h3 id="s-h">Showdown: turns a conference crowd into a ranked deal list</h3>
+        <p class="chip">Trial-run on three real industry conferences</p>
+      </div>
+      <div class="study-body">
+        <div class="study-text">
+          <p><strong>The problem.</strong> Deal teams go to conferences to find companies worth backing. The useful information is scattered across agendas, speaker pages, sponsor walls and exhibitor lists, and checking each company by hand takes days.</p>
+          <p><strong>What I built.</strong></p>
+          <ul class="did">
+            <li>Reads a conference's public pages and pulls out every company and person on them: speakers, sponsors and their tier, exhibitors and startup programs.</li>
+            <li>Finds each company's website, what it does and who owns it, then ranks it against the firm's investment criteria, with the evidence behind every score.</li>
+            <li>A private web app for the deal team: filters, watchlists, company briefs, follow-ups, and Excel and CRM exports.</li>
+            <li>Built for trust: sign-in with lockout, an audit log, and personal contact details stripped from attendee lists on import.</li>
+          </ul>
+        </div>
+        <figure class="viz" aria-label="Bars showing what Showdown found among 799 companies from three events, leading to a ranked shortlist">
+          <svg viewBox="0 0 360 300" role="img" aria-hidden="true">
+            <text class="v-t-mute" x="12" y="22">3 conferences in</text>
+            <text class="v-t" x="12" y="52">799 companies found</text>
+            <rect class="v-bar" x="12" y="60" width="336" height="12" rx="6"/>
+            <text class="v-t" x="12" y="92">679 websites found</text>
+            <rect class="v-bar2" x="12" y="100" width="286" height="12" rx="6"/>
+            <text class="v-t" x="12" y="132">504 owners traced</text>
+            <rect class="v-bar2" x="12" y="140" width="212" height="12" rx="6"/>
+            <text class="v-t" x="12" y="172">262 business types confirmed</text>
+            <rect class="v-bar2" x="12" y="180" width="110" height="12" rx="6"/>
+            <rect class="v-out" x="12" y="216" width="336" height="66" rx="10"/>
+            <text class="v-t-acc" x="26" y="238">Ranked shortlist</text>
+            <text class="v-t" x="26" y="256">Fit score · owner · what it does</text>
+            <text class="v-t-mute" x="26" y="272">Every score links to its evidence</text>
+          </svg>
+        </figure>
+      </div>
+      <dl class="nums">
+        <div><dt>799</dt><dd>companies found at three events in one run</dd></div>
+        <div><dt>27 of 27</dt><dd>websites right in a 30-company spot check</dd></div>
+        <div><dt>183</dt><dd>automated tests, run on every one of 19 releases</dd></div>
+        <div><dt>25</dt><dd>features proven end to end</dd></div>
+      </dl>
+      <p class="fine">No firm names, investment criteria, prospects or internal data are shown.</p>
+    </article>
+
+    <article class="study" id="thinking-method" aria-labelledby="t-h">
+      <div class="study-head">
+        <p class="kicker">My own start-up · founder and builder</p>
+        <h3 id="t-h">The Thinking Method™: AI that makes students think instead of writing for them</h3>
+        <p class="chip">Live pilot with students since December 2026 · English and Türkçe</p>
+      </div>
+      <div class="study-body">
+        <div class="study-text">
+          <p><strong>Why it matters.</strong> 94% of UK undergraduates say they use generative AI for assessed work (<a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/" rel="noopener">HEPI, 2026</a>). In a study of nearly 1,000 high school students in Türkiye, those given an open chatbot scored 17% worse on the exam once it was taken away, while a version built to guide them showed no drop (<a href="https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education" rel="noopener">Bastani et al., PNAS, 2025</a>). The tool decides whether students learn.</p>
+          <p><strong>What it does.</strong></p>
+          <ul class="did">
+            <li>The student does the thinking. The Thinking Method guides them all the way to finished, original work in their own words.</li>
+            <li>Every source it points to is checked before the student sees it, so made-up references don't get through.</li>
+            <li>The finished paper shows where its words came from, so the student can stand behind every line.</li>
+          </ul>
+          <p class="cta-line"><a class="btn small" href="mailto:mohammadhamdani2025@gmail.com?subject=The%20Thinking%20Method%20walkthrough">Ask for a private walkthrough</a></p>
+        </div>
+        <figure class="viz" aria-label="Illustration: the student's thinking goes in, a closed box marked private, and an original paper comes out">
+          <svg viewBox="0 0 360 300" role="img" aria-hidden="true">
+            <rect class="v-panel" x="10" y="20" width="100" height="120" rx="12"/>
+            <text class="v-t-acc" x="60" y="48" text-anchor="middle">Your</text>
+            <text class="v-t-acc" x="60" y="64" text-anchor="middle">thinking</text>
+            <path class="v-scrib" d="M28 86 q14 -10 28 0 t28 0 M28 104 q12 -8 24 0 t24 0 t20 0 M28 122 q16 -10 32 0 t26 0"/>
+            <path class="v-arrow" d="M114 80 h22"/><path class="v-head" d="M134 74 l8 6 l-8 6z"/>
+            <rect class="v-lock" x="146" y="30" width="80" height="100" rx="14"/>
+            <rect class="v-lock-b" x="170" y="68" width="32" height="26" rx="5"/>
+            <path class="v-lock-s" d="M176 68 v-8 a10 10 0 0 1 20 0 v8"/>
+            <text class="v-t-inv" x="186" y="116" text-anchor="middle">Private</text>
+            <path class="v-arrow" d="M230 80 h22"/><path class="v-head" d="M250 74 l8 6 l-8 6z"/>
+            <rect class="v-paper" x="262" y="14" width="88" height="132" rx="8"/>
+            <line class="v-pl" x1="274" y1="40" x2="338" y2="40"/><line class="v-pl" x1="274" y1="54" x2="330" y2="54"/><line class="v-pl" x1="274" y1="68" x2="338" y2="68"/><line class="v-pl" x1="274" y1="82" x2="322" y2="82"/><line class="v-pl" x1="274" y1="96" x2="336" y2="96"/>
+            <text class="v-t-sm" x="306" y="128" text-anchor="middle">Your paper</text>
+            <rect class="v-tag" x="20" y="176" width="320" height="30" rx="15"/>
+            <text class="v-t" x="180" y="196" text-anchor="middle">Original work, in the student's own words</text>
+            <rect class="v-tag" x="20" y="214" width="320" height="30" rx="15"/>
+            <text class="v-t" x="180" y="234" text-anchor="middle">Every suggested source checked</text>
+            <rect class="v-tag" x="20" y="252" width="320" height="30" rx="15"/>
+            <text class="v-t" x="180" y="272" text-anchor="middle">Every line traceable to the student</text>
+          </svg>
+        </figure>
+      </div>
+      <p class="fine">How it works, its code and its design stay private. Walkthroughs are live, on a call.</p>
+    </article>
   </div>
 </section>
+
 
 <section aria-labelledby="usm-h">
   <div class="wrap">
@@ -252,6 +424,7 @@
     <p>Istanbul, Türkiye · MBA candidate, Bahçeşehir University, expected January 2028.</p>
     <p><a href="system.html">How the US Mobile system worked</a> · <a href="https://www.linkedin.com/in/syed-mohammad-hamdani-295851213" rel="noopener">LinkedIn</a></p>
     <p>This page is independent of US Mobile, Cervana AI, Red Pocket Mobile and Moose Mobile.</p>
+    <p>© 2026 Syed Mohammad Raza Hamdani. The Thinking Method™ is his own start-up; its method, code and design are not public.</p>
   </div>
 </footer>
 
