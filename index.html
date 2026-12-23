@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Syed Mohammad Raza Hamdani, AI operations and AI builder</title>
-<meta name="claude:search" content="Personal portfolio of an AI operations lead and builder. Opens with who he is, key figures and buttons to case studies, an interactive walkthrough, live demos and email, a prominent walkthrough banner, then three unofficial help desk demos, two product case studies with drawn illustrations (a private equity deal-sourcing engine and his study start-up), case studies from running support AI at a US carrier, and contact details. Calm green and off-white design with a serif headline.">
+<meta name="claude:search" content="Personal portfolio of an AI operations lead and builder. Opens with who he is, buttons to an interactive walkthrough, live demos and email, a CV download and key figures, then case studies from running support AI at a US carrier, three unofficial help desk demos, two product case studies with drawn illustrations (a private equity deal-sourcing engine and his study start-up), and contact details. Calm green and off-white design with a serif headline.">
 <meta name="description" content="AI operations lead and builder. Live help desk demos, product case studies, and case studies from running the AI side of support at a US carrier.">
 <style>
   :root {
@@ -57,9 +57,10 @@
   .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0.55rem 1.1rem; border-radius: 999px; font-weight: 600; text-decoration: none; border: 1.5px solid currentColor; }
   .btn.primary { background: var(--band-ink); color: var(--band); border-color: var(--band-ink); }
   .meta { font-size: 0.95rem; opacity: 0.85; margin: 0; }
+  .meta.links { opacity: 1; font-weight: 600; margin-bottom: 0.6rem; }
 
   /* Figures */
-  .figs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; padding: 2rem 0; border-bottom: 1px solid var(--line); }
+  .figs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; padding: 2rem 1.25rem; border-bottom: 1px solid var(--line); }
   .figs b { display: block; font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 500; font-size: clamp(1.7rem, 4vw, 2.3rem); color: var(--accent); line-height: 1.1; }
   .figs span { font-size: 0.95rem; color: var(--muted); }
   @media (max-width: 46rem) { .figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -161,7 +162,6 @@
   .walk-k { font-size: 0.88rem; opacity: 0.85; }
   .walk strong { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 500; font-size: clamp(1.15rem, 3vw, 1.45rem); line-height: 1.25; }
   .walk-go { font-weight: 600; margin-top: 0.3rem; }
-  .walk-top { margin-top: 2rem; }
 </style>
 </head>
 <body>
@@ -174,12 +174,11 @@
     <p class="lede">I make customer support AI give the right answer, and I build the software that does it.</p>
     <p class="sub">At US Mobile, a US carrier with about a million customers, I owned what its AI told 300+ support agents to say, across about 178,000 chats a month, and was promoted to Lead. Now I build AI products end to end.</p>
     <div class="ctas">
-      <a class="btn primary" href="#work">See the case studies</a>
-      <a class="btn" href="system.html">Interactive walkthrough</a>
+      <a class="btn primary" href="system.html">See how I ran it</a>
       <a class="btn" href="#demos">Try the live demos</a>
       <a class="btn" href="mailto:mohammadhamdani2025@gmail.com">Email me</a>
-      <a class="btn" href="https://www.linkedin.com/in/syed-mohammad-hamdani-295851213" rel="noopener">LinkedIn</a>
     </div>
+    <p class="meta links"><a href="CV_Hamdani_AI-Operations.pdf">Download my CV (PDF)</a> · <a href="https://www.linkedin.com/in/syed-mohammad-hamdani-295851213" rel="noopener">LinkedIn</a></p>
     <p class="meta">Istanbul, Turkey · Available now, remote worldwide · mohammadhamdani2025@gmail.com</p>
   </div>
 </header>
@@ -193,9 +192,42 @@
   <div><b>14 months</b><span>from analyst to Lead</span></div>
 </div>
 
-<div class="wrap">
-  <a class="walk walk-top" href="system.html"><span class="walk-k">Interactive walkthrough</span><strong>How I ran the AI side of support for a US carrier with about a million customers</strong><span class="walk-go">Open the walkthrough →</span></a>
-</div>
+<section id="us-mobile" aria-labelledby="usm-h">
+  <div class="wrap">
+    <h2 id="usm-h">At US Mobile: running the AI side of support</h2>
+    <p class="cap">Seventeen months, promoted to Lead after fourteen. The AI drafted replies for agents in chat and email; I authored and owned the playbooks it followed, the style guide that set how it talked, and the testing and release process for every change.</p>
+    <a class="walk" href="system.html"><span class="walk-k">Interactive walkthrough</span><strong>See how the US carrier support AI worked, step by step</strong><span class="walk-go">Open the walkthrough →</span></a>
+    <div class="cases">
+      <div class="case">
+        <h3>Checked every change before customers saw it</h3>
+        <p>A package of 233 proposed changes across 35 playbooks. I checked each against the live text and a register of approved facts.</p>
+        <p class="result"><strong>200 shipped.</strong> The changes that invented prices and promo codes were stopped first.</p>
+      </div>
+      <div class="case">
+        <h3>Audited the whole system, then fixed it at once</h3>
+        <p>The first live audit of the AI's output: wrong answers, broken hand-offs and routing errors, ranked by severity.</p>
+        <p class="result"><strong>59 findings across 24 playbooks</strong>, all addressed in one controlled release. It became the release process.</p>
+      </div>
+      <div class="case">
+        <h3>Designed for how people really work</h3>
+        <p>63% of the AI's instructions sat behind buttons most agents never pressed, so drafts often went missing. I redesigned the playbooks to draft with no agent input.</p>
+        <p class="result"><strong>Rolled out across the set</strong> after the first four, at management's direction.</p>
+      </div>
+      <div class="case">
+        <h3>Launched AI drafting for email from nothing</h3>
+        <p>One response framework, seven playbooks and a pilot with agents.</p>
+        <p class="result"><strong>6,000+ emails a month in two weeks</strong>, 8 in 10 accepted drafts sent unedited. Promoted to Lead the same month.</p>
+      </div>
+    </div>
+    <h3 style="margin-top:2rem">How I work</h3>
+    <ol class="steps">
+      <li><strong>Test</strong>Every change is tested against live conversations before it goes out.</li>
+      <li><strong>Rank</strong>Findings are ranked by severity.</li>
+      <li><strong>Log</strong>A changelog, a decisions log and a register of approved facts.</li>
+      <li><strong>Release</strong>Changes go out together, in one coordinated release.</li>
+    </ol>
+  </div>
+</section>
 
 <section id="demos" aria-labelledby="demos-h">
   <div class="wrap">
@@ -324,44 +356,6 @@
       </div>
       <p class="fine">How it works, its code and its design stay private. Walkthroughs are live, on a call.</p>
     </article>
-  </div>
-</section>
-
-
-<section aria-labelledby="usm-h">
-  <div class="wrap">
-    <h2 id="usm-h">At US Mobile: running the AI side of support</h2>
-    <p class="cap">Seventeen months, from the support floor to Lead. The AI drafted replies for agents in chat and email; I authored and owned the playbooks it followed, the style guide that set how it talked, and the testing and release process for every change.</p>
-    <a class="walk" href="system.html"><span class="walk-k">Interactive walkthrough</span><strong>See how the US carrier support AI worked, step by step</strong><span class="walk-go">Open the walkthrough →</span></a>
-    <div class="cases">
-      <div class="case">
-        <h3>Checked every change before customers saw it</h3>
-        <p>A package of 233 proposed changes across 35 playbooks. I checked each against the live text and a register of approved facts.</p>
-        <p class="result"><strong>200 shipped.</strong> The changes that invented prices and promo codes were stopped first.</p>
-      </div>
-      <div class="case">
-        <h3>Audited the whole system, then fixed it at once</h3>
-        <p>The first live audit of the AI's output: wrong answers, broken hand-offs and routing errors, ranked by severity.</p>
-        <p class="result"><strong>59 findings across 24 playbooks</strong>, all addressed in one controlled release. It became the release process.</p>
-      </div>
-      <div class="case">
-        <h3>Designed for how people really work</h3>
-        <p>63% of the AI's instructions sat behind buttons most agents never pressed, so drafts often went missing. I redesigned the playbooks to draft with no agent input.</p>
-        <p class="result"><strong>Rolled out across the set</strong> after the first four, at management's direction.</p>
-      </div>
-      <div class="case">
-        <h3>Launched AI drafting for email from nothing</h3>
-        <p>One response framework, seven playbooks and a pilot with agents.</p>
-        <p class="result"><strong>6,000+ emails a month in two weeks</strong>, 8 in 10 accepted drafts sent unedited. Promoted to Lead the same month.</p>
-      </div>
-    </div>
-    <h3 style="margin-top:2rem">How I work</h3>
-    <ol class="steps">
-      <li><strong>Test</strong>Every change is tested against live conversations before it goes out.</li>
-      <li><strong>Rank</strong>Findings are ranked by severity.</li>
-      <li><strong>Log</strong>A changelog, a decisions log and a register of approved facts.</li>
-      <li><strong>Release</strong>Changes go out together, in one coordinated release.</li>
-    </ol>
   </div>
 </section>
 
